@@ -488,7 +488,7 @@
       (type (;20;) (func (param "trigger" s32)))
       (export (;27;) "wld-sendtrigger" (func (type 20)))
       (export (;28;) "wld-senduntrigger" (func (type 20)))
-      (type (;21;) (func (param "guild-a" s32) (param "guild-b" s32) (param "attitude" s32)))
+      (type (;21;) (func (param "guild-a" s32) (param "attitude" s32) (param "guild-b" s32)))
       (export (;29;) "wld-setguildattitude" (func (type 21)))
       (type (;22;) (func (param "hour" s32) (param "minute" s32) (param "mob-name" s32) (param "state" s32)))
       (export (;30;) "wld-setmobroutine" (func (type 22)))
