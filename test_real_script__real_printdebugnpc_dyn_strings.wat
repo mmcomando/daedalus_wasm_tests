@@ -1956,7 +1956,11 @@
       ;; [i32 i32 i32]
       call 1
       ;; []
-      global.get 13
+      i32.const 1616
+      ;; [i32]
+      i32.const 0
+      ;; [i32 i32]
+      call 0
       ;; [i32]
       call 323
       ;; []
@@ -2006,7 +2010,11 @@
       ;; []
       i32.const 76151
       ;; [i32]
-      global.get 13
+      i32.const 1616
+      ;; [i32 i32]
+      i32.const 0
+      ;; [i32 i32 i32]
+      call 0
       ;; [i32 i32]
       call 323
       ;; [i32]
