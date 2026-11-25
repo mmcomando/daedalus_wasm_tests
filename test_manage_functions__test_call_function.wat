@@ -15,20 +15,22 @@
   (core module $main (;0;)
     (type (;0;) (func))
     (type (;1;) (func (result i32)))
-    (type (;2;) (func (param i32 i32 i32 i32) (result i32)))
-    (type (;3;) (func (param i32)))
-    (type (;4;) (func (param i32) (result i32)))
-    (type (;5;) (func (param i32 i32) (result i32)))
-    (type (;6;) (func (param i32 i32) (result i32)))
+    (type (;2;) (func (param i32 i32)))
+    (type (;3;) (func (param i32 i32) (result i32)))
+    (type (;4;) (func (param i32 i32 i32 i32) (result i32)))
+    (type (;5;) (func (param i32)))
+    (type (;6;) (func (param i32) (result i32)))
     (type (;7;) (func (param i32 i32 i32)))
-    (type (;8;) (func (param i32 i32 i32) (result i32)))
-    (type (;9;) (func (param i32 i32 i32 i32)))
-    (type (;10;) (func))
-    (type (;11;) (func (result i32)))
-    (import "mmcomando:zengine-scripts/symbols@0.1.0" "get-symbol" (func (;0;) (type 6)))
-    (import "mmcomando:zengine-scripts/symbols@0.1.0" "set-symbol" (func (;1;) (type 7)))
-    (import "mmcomando:zengine-scripts/symbols@0.1.0" "get-member" (func (;2;) (type 8)))
-    (import "mmcomando:zengine-scripts/symbols@0.1.0" "set-member" (func (;3;) (type 9)))
+    (type (;8;) (func (param i32 i32) (result i32)))
+    (type (;9;) (func (param i32 i32 i32)))
+    (type (;10;) (func (param i32 i32 i32) (result i32)))
+    (type (;11;) (func (param i32 i32 i32 i32)))
+    (type (;12;) (func))
+    (type (;13;) (func (result i32)))
+    (import "mmcomando:zengine-scripts/symbols@0.1.0" "get-symbol" (func (;0;) (type 8)))
+    (import "mmcomando:zengine-scripts/symbols@0.1.0" "set-symbol" (func (;1;) (type 9)))
+    (import "mmcomando:zengine-scripts/symbols@0.1.0" "get-member" (func (;2;) (type 10)))
+    (import "mmcomando:zengine-scripts/symbols@0.1.0" "set-member" (func (;3;) (type 11)))
     (table (;0;) 2 funcref)
     (memory (;0;) 1)
     (memory (;1;) 1)
@@ -55,6 +57,7 @@
     (export "mmcomando:zengine-scripts/manage@0.1.0#get-symbol-id" (func 9))
     (export "mmcomando:zengine-scripts/manage@0.1.0#call-function" (func 10))
     (export "mmcomando:zengine-scripts/manage@0.1.0#call-function-discard" (func 11))
+    (export "mmcomando:zengine-scripts/manage@0.1.0#call-function-args2-discard" (func 19))
     (export "mmcomando:zengine-scripts/manage@0.1.0#call-function-bool" (func 17))
     (export "mmcomando:zengine-scripts/manage@0.1.0#get-all-symbols-num" (func 12))
     (export "mmcomando:zengine-scripts/manage@0.1.0#get-all-strings-num" (func 13))
@@ -62,9 +65,9 @@
     (export "mmcomando:zengine-scripts/manage@0.1.0#get-symbol-values" (func 15))
     (export "mmcomando:zengine-scripts/manage@0.1.0#get-symbols-memory-size" (func 16))
     (export "memory" (memory 0))
-    (export "mmcomando:zengine-scripts/manage@0.1.0#test-func" (func 20))
-    (elem (;0;) (table 0) (i32.const 0) func 19 20)
-    (func (;4;) (type 2) (param i32 i32 i32 i32) (result i32)
+    (export "mmcomando:zengine-scripts/manage@0.1.0#test-func" (func 21))
+    (elem (;0;) (table 0) (i32.const 0) func 20 21)
+    (func (;4;) (type 4) (param i32 i32 i32 i32) (result i32)
       (local i32 i32 i32)
       local.get 1
       ;; [i32]
@@ -143,7 +146,7 @@
       end
       ;; [i32]
     )
-    (func (;5;) (type 2) (param i32 i32 i32 i32) (result i32)
+    (func (;5;) (type 4) (param i32 i32 i32 i32) (result i32)
       (local i32)
       local.get 2
       ;; [i32]
@@ -216,19 +219,19 @@
       local.get 4
       ;; [i32]
     )
-    (func (;6;) (type 3) (param i32)
+    (func (;6;) (type 5) (param i32)
       local.get 0
       ;; [i32]
       global.set 0
       ;; []
     )
-    (func (;7;) (type 3) (param i32)
+    (func (;7;) (type 5) (param i32)
       local.get 0
       ;; [i32]
       global.set 13
       ;; []
     )
-    (func (;8;) (type 4) (param i32) (result i32)
+    (func (;8;) (type 6) (param i32) (result i32)
       local.get 0
       ;; [i32]
       i32.const 8
@@ -240,7 +243,7 @@
       i32.add
       ;; [i32]
     )
-    (func (;9;) (type 5) (param i32 i32) (result i32)
+    (func (;9;) (type 3) (param i32 i32) (result i32)
       (local i32 i32 i32)
       i32.const 0
       ;; [i32]
@@ -337,7 +340,7 @@
       end
       ;; [i32]
     )
-    (func (;10;) (type 3) (param i32)
+    (func (;10;) (type 5) (param i32)
       local.get 0
       ;; [i32]
       i32.const 16
@@ -349,7 +352,7 @@
       call_indirect (type 0)
       ;; []
     )
-    (func (;11;) (type 3) (param i32)
+    (func (;11;) (type 5) (param i32)
       (local i32 i32)
       local.get 0
       ;; [i32]
@@ -394,7 +397,7 @@
       global.get 8
       ;; [i32]
     )
-    (func (;14;) (type 4) (param i32) (result i32)
+    (func (;14;) (type 6) (param i32) (result i32)
       (local i32 i32 i32)
       i32.const 0
       ;; [i32]
@@ -523,7 +526,7 @@
       local.get 1
       ;; [i32]
     )
-    (func (;15;) (type 4) (param i32) (result i32)
+    (func (;15;) (type 6) (param i32) (result i32)
       (local i32 i32 i32 i32)
       local.get 0
       ;; [i32]
@@ -604,7 +607,7 @@
       global.get 12
       ;; [i32]
     )
-    (func (;17;) (type 4) (param i32) (result i32)
+    (func (;17;) (type 6) (param i32) (result i32)
       local.get 0
       ;; [i32]
       i32.const 16
@@ -620,7 +623,7 @@
       i32.ne
       ;; [i32]
     )
-    (func (;18;) (type 5) (param i32 i32) (result i32)
+    (func (;18;) (type 3) (param i32 i32) (result i32)
       (local i32 i32 i32)
       local.get 1
       ;; [i32]
@@ -729,12 +732,57 @@
       i32.add
       ;; [i32]
     )
-    (func (;19;) (type 10)
+    (func (;19;) (type 7) (param i32 i32 i32)
+      (local i32 i32)
+      local.get 0
+      ;; [i32]
+      i32.const 16
+      ;; [i32 i32]
+      i32.mul
+      ;; [i32]
+      local.set 3
+      ;; []
+      local.get 3
+      ;; [i32]
+      i32.load 1 offset=8
+      ;; [i32]
+      local.set 4
+      ;; []
+      local.get 3
+      ;; [i32]
+      i32.load8_u 1 offset=2
+      ;; [i32]
+      if ;; label = @1
+        ;; []
+        local.get 1
+        ;; [i32]
+        local.get 2
+        ;; [i32 i32]
+        local.get 4
+        ;; [i32 i32 i32]
+        call_indirect (type 3)
+        ;; [i32]
+        drop
+        ;; []
+      else
+        ;; []
+        local.get 1
+        ;; [i32]
+        local.get 2
+        ;; [i32 i32]
+        local.get 4
+        ;; [i32 i32 i32]
+        call_indirect (type 2)
+        ;; []
+      end
+      ;; []
+    )
+    (func (;20;) (type 12)
       (local i32 i32)
       return
       ;; []
     )
-    (func (;20;) (type 11) (result i32)
+    (func (;21;) (type 13) (result i32)
       (local i32 i32)
       i32.const 55
       ;; [i32]
@@ -789,25 +837,28 @@
   (func $call-function (;8;) (type 7) (canon lift (core func $mmcomando:zengine-scripts/manage@0.1.0#call-function)))
   (alias core export $main "mmcomando:zengine-scripts/manage@0.1.0#call-function-discard" (core func $mmcomando:zengine-scripts/manage@0.1.0#call-function-discard (;10;)))
   (func $call-function-discard (;9;) (type 7) (canon lift (core func $mmcomando:zengine-scripts/manage@0.1.0#call-function-discard)))
-  (type (;8;) (func (param "symbol-id" s32) (result bool)))
-  (alias core export $main "mmcomando:zengine-scripts/manage@0.1.0#call-function-bool" (core func $mmcomando:zengine-scripts/manage@0.1.0#call-function-bool (;11;)))
-  (func $call-function-bool (;10;) (type 8) (canon lift (core func $mmcomando:zengine-scripts/manage@0.1.0#call-function-bool)))
-  (type (;9;) (func (param "symbol-name" string) (result 2)))
-  (alias core export $main "mmcomando:zengine-scripts/manage@0.1.0#get-symbol-id" (core func $mmcomando:zengine-scripts/manage@0.1.0#get-symbol-id (;12;)))
-  (func $get-symbol-id (;11;) (type 9) (canon lift (core func $mmcomando:zengine-scripts/manage@0.1.0#get-symbol-id) (memory $memory) (realloc $cabi_realloc) string-encoding=utf8))
-  (alias core export $main "mmcomando:zengine-scripts/manage@0.1.0#get-all-symbols-num" (core func $mmcomando:zengine-scripts/manage@0.1.0#get-all-symbols-num (;13;)))
-  (func $get-all-symbols-num (;12;) (type 4) (canon lift (core func $mmcomando:zengine-scripts/manage@0.1.0#get-all-symbols-num)))
-  (alias core export $main "mmcomando:zengine-scripts/manage@0.1.0#get-all-strings-num" (core func $mmcomando:zengine-scripts/manage@0.1.0#get-all-strings-num (;14;)))
-  (func $get-all-strings-num (;13;) (type 4) (canon lift (core func $mmcomando:zengine-scripts/manage@0.1.0#get-all-strings-num)))
-  (type (;10;) (func (param "symbol-id" s32) (result 3)))
-  (alias core export $main "mmcomando:zengine-scripts/manage@0.1.0#get-symbol-info" (core func $mmcomando:zengine-scripts/manage@0.1.0#get-symbol-info (;15;)))
-  (func $get-symbol-info (;14;) (type 10) (canon lift (core func $mmcomando:zengine-scripts/manage@0.1.0#get-symbol-info) (memory $memory)))
-  (type (;11;) (list s32))
-  (type (;12;) (func (param "symbol-id" s32) (result 11)))
-  (alias core export $main "mmcomando:zengine-scripts/manage@0.1.0#get-symbol-values" (core func $mmcomando:zengine-scripts/manage@0.1.0#get-symbol-values (;16;)))
-  (func $get-symbol-values (;15;) (type 12) (canon lift (core func $mmcomando:zengine-scripts/manage@0.1.0#get-symbol-values) (memory $memory)))
-  (alias core export $main "mmcomando:zengine-scripts/manage@0.1.0#get-symbols-memory-size" (core func $mmcomando:zengine-scripts/manage@0.1.0#get-symbols-memory-size (;17;)))
-  (func $get-symbols-memory-size (;16;) (type 4) (canon lift (core func $mmcomando:zengine-scripts/manage@0.1.0#get-symbols-memory-size)))
+  (type (;8;) (func (param "symbol-id" s32) (param "arg0" s32) (param "arg1" s32)))
+  (alias core export $main "mmcomando:zengine-scripts/manage@0.1.0#call-function-args2-discard" (core func $mmcomando:zengine-scripts/manage@0.1.0#call-function-args2-discard (;11;)))
+  (func $call-function-args2-discard (;10;) (type 8) (canon lift (core func $mmcomando:zengine-scripts/manage@0.1.0#call-function-args2-discard)))
+  (type (;9;) (func (param "symbol-id" s32) (result bool)))
+  (alias core export $main "mmcomando:zengine-scripts/manage@0.1.0#call-function-bool" (core func $mmcomando:zengine-scripts/manage@0.1.0#call-function-bool (;12;)))
+  (func $call-function-bool (;11;) (type 9) (canon lift (core func $mmcomando:zengine-scripts/manage@0.1.0#call-function-bool)))
+  (type (;10;) (func (param "symbol-name" string) (result 2)))
+  (alias core export $main "mmcomando:zengine-scripts/manage@0.1.0#get-symbol-id" (core func $mmcomando:zengine-scripts/manage@0.1.0#get-symbol-id (;13;)))
+  (func $get-symbol-id (;12;) (type 10) (canon lift (core func $mmcomando:zengine-scripts/manage@0.1.0#get-symbol-id) (memory $memory) (realloc $cabi_realloc) string-encoding=utf8))
+  (alias core export $main "mmcomando:zengine-scripts/manage@0.1.0#get-all-symbols-num" (core func $mmcomando:zengine-scripts/manage@0.1.0#get-all-symbols-num (;14;)))
+  (func $get-all-symbols-num (;13;) (type 4) (canon lift (core func $mmcomando:zengine-scripts/manage@0.1.0#get-all-symbols-num)))
+  (alias core export $main "mmcomando:zengine-scripts/manage@0.1.0#get-all-strings-num" (core func $mmcomando:zengine-scripts/manage@0.1.0#get-all-strings-num (;15;)))
+  (func $get-all-strings-num (;14;) (type 4) (canon lift (core func $mmcomando:zengine-scripts/manage@0.1.0#get-all-strings-num)))
+  (type (;11;) (func (param "symbol-id" s32) (result 3)))
+  (alias core export $main "mmcomando:zengine-scripts/manage@0.1.0#get-symbol-info" (core func $mmcomando:zengine-scripts/manage@0.1.0#get-symbol-info (;16;)))
+  (func $get-symbol-info (;15;) (type 11) (canon lift (core func $mmcomando:zengine-scripts/manage@0.1.0#get-symbol-info) (memory $memory)))
+  (type (;12;) (list s32))
+  (type (;13;) (func (param "symbol-id" s32) (result 12)))
+  (alias core export $main "mmcomando:zengine-scripts/manage@0.1.0#get-symbol-values" (core func $mmcomando:zengine-scripts/manage@0.1.0#get-symbol-values (;17;)))
+  (func $get-symbol-values (;16;) (type 13) (canon lift (core func $mmcomando:zengine-scripts/manage@0.1.0#get-symbol-values) (memory $memory)))
+  (alias core export $main "mmcomando:zengine-scripts/manage@0.1.0#get-symbols-memory-size" (core func $mmcomando:zengine-scripts/manage@0.1.0#get-symbols-memory-size (;18;)))
+  (func $get-symbols-memory-size (;17;) (type 4) (canon lift (core func $mmcomando:zengine-scripts/manage@0.1.0#get-symbols-memory-size)))
   (component $mmcomando:zengine-scripts/manage@0.1.0-shim-component (;0;)
     (type (;0;) (func (result s32)))
     (import "import-func-test-func" (func (;0;) (type 0)))
@@ -819,50 +870,54 @@
     (type (;3;) (func (param "symbol-id" s32)))
     (import "import-func-call-function" (func (;4;) (type 3)))
     (import "import-func-call-function-discard" (func (;5;) (type 3)))
-    (type (;4;) (func (param "symbol-id" s32) (result bool)))
-    (import "import-func-call-function-bool" (func (;6;) (type 4)))
-    (type (;5;) (option s32))
-    (type (;6;) (func (param "symbol-name" string) (result 5)))
-    (import "import-func-get-symbol-id" (func (;7;) (type 6)))
-    (import "import-func-get-all-symbols-num" (func (;8;) (type 0)))
-    (import "import-func-get-all-strings-num" (func (;9;) (type 0)))
-    (type (;7;) (enum "float" "int" "str" "class" "function" "prototype" "instance" "variable-argument"))
-    (import "import-type-symbol-kind" (type (;8;) (eq 7)))
-    (type (;9;) (record (field "kind" 8) (field "parent" 5) (field "function" 5) (field "is-const" bool) (field "is-class-member" bool) (field "address-or-offset" u32) (field "element-count" u32)))
-    (import "import-type-symbol-info" (type (;10;) (eq 9)))
-    (type (;11;) (func (param "symbol-id" s32) (result 10)))
-    (import "import-func-get-symbol-info" (func (;10;) (type 11)))
-    (type (;12;) (list s32))
-    (type (;13;) (func (param "symbol-id" s32) (result 12)))
-    (import "import-func-get-symbol-values" (func (;11;) (type 13)))
-    (import "import-func-get-symbols-memory-size" (func (;12;) (type 0)))
-    (type (;14;) (enum "float" "int" "str" "class" "function" "prototype" "instance" "variable-argument"))
-    (export (;15;) "symbol-kind" (type 14))
-    (type (;16;) (option s32))
-    (type (;17;) (record (field "kind" 15) (field "parent" 16) (field "function" 16) (field "is-const" bool) (field "is-class-member" bool) (field "address-or-offset" u32) (field "element-count" u32)))
-    (export (;18;) "symbol-info" (type 17))
-    (type (;19;) (func (result s32)))
-    (export (;13;) "test-func" (func 0) (func (type 19)))
-    (type (;20;) (func (param "instance-id" s32)))
-    (export (;14;) "set-instance" (func 1) (func (type 20)))
-    (export (;15;) "set-self" (func 2) (func (type 20)))
-    (type (;21;) (func (param "symbol-id" s32) (result string)))
-    (export (;16;) "get-name" (func 3) (func (type 21)))
-    (type (;22;) (func (param "symbol-id" s32)))
-    (export (;17;) "call-function" (func 4) (func (type 22)))
-    (export (;18;) "call-function-discard" (func 5) (func (type 22)))
-    (type (;23;) (func (param "symbol-id" s32) (result bool)))
-    (export (;19;) "call-function-bool" (func 6) (func (type 23)))
-    (type (;24;) (func (param "symbol-name" string) (result 16)))
-    (export (;20;) "get-symbol-id" (func 7) (func (type 24)))
-    (export (;21;) "get-all-symbols-num" (func 8) (func (type 19)))
-    (export (;22;) "get-all-strings-num" (func 9) (func (type 19)))
-    (type (;25;) (func (param "symbol-id" s32) (result 18)))
-    (export (;23;) "get-symbol-info" (func 10) (func (type 25)))
-    (type (;26;) (list s32))
-    (type (;27;) (func (param "symbol-id" s32) (result 26)))
-    (export (;24;) "get-symbol-values" (func 11) (func (type 27)))
-    (export (;25;) "get-symbols-memory-size" (func 12) (func (type 19)))
+    (type (;4;) (func (param "symbol-id" s32) (param "arg0" s32) (param "arg1" s32)))
+    (import "import-func-call-function-args2-discard" (func (;6;) (type 4)))
+    (type (;5;) (func (param "symbol-id" s32) (result bool)))
+    (import "import-func-call-function-bool" (func (;7;) (type 5)))
+    (type (;6;) (option s32))
+    (type (;7;) (func (param "symbol-name" string) (result 6)))
+    (import "import-func-get-symbol-id" (func (;8;) (type 7)))
+    (import "import-func-get-all-symbols-num" (func (;9;) (type 0)))
+    (import "import-func-get-all-strings-num" (func (;10;) (type 0)))
+    (type (;8;) (enum "float" "int" "str" "class" "function" "prototype" "instance" "variable-argument"))
+    (import "import-type-symbol-kind" (type (;9;) (eq 8)))
+    (type (;10;) (record (field "kind" 9) (field "parent" 6) (field "function" 6) (field "is-const" bool) (field "is-class-member" bool) (field "address-or-offset" u32) (field "element-count" u32)))
+    (import "import-type-symbol-info" (type (;11;) (eq 10)))
+    (type (;12;) (func (param "symbol-id" s32) (result 11)))
+    (import "import-func-get-symbol-info" (func (;11;) (type 12)))
+    (type (;13;) (list s32))
+    (type (;14;) (func (param "symbol-id" s32) (result 13)))
+    (import "import-func-get-symbol-values" (func (;12;) (type 14)))
+    (import "import-func-get-symbols-memory-size" (func (;13;) (type 0)))
+    (type (;15;) (enum "float" "int" "str" "class" "function" "prototype" "instance" "variable-argument"))
+    (export (;16;) "symbol-kind" (type 15))
+    (type (;17;) (option s32))
+    (type (;18;) (record (field "kind" 16) (field "parent" 17) (field "function" 17) (field "is-const" bool) (field "is-class-member" bool) (field "address-or-offset" u32) (field "element-count" u32)))
+    (export (;19;) "symbol-info" (type 18))
+    (type (;20;) (func (result s32)))
+    (export (;14;) "test-func" (func 0) (func (type 20)))
+    (type (;21;) (func (param "instance-id" s32)))
+    (export (;15;) "set-instance" (func 1) (func (type 21)))
+    (export (;16;) "set-self" (func 2) (func (type 21)))
+    (type (;22;) (func (param "symbol-id" s32) (result string)))
+    (export (;17;) "get-name" (func 3) (func (type 22)))
+    (type (;23;) (func (param "symbol-id" s32)))
+    (export (;18;) "call-function" (func 4) (func (type 23)))
+    (export (;19;) "call-function-discard" (func 5) (func (type 23)))
+    (type (;24;) (func (param "symbol-id" s32) (param "arg0" s32) (param "arg1" s32)))
+    (export (;20;) "call-function-args2-discard" (func 6) (func (type 24)))
+    (type (;25;) (func (param "symbol-id" s32) (result bool)))
+    (export (;21;) "call-function-bool" (func 7) (func (type 25)))
+    (type (;26;) (func (param "symbol-name" string) (result 17)))
+    (export (;22;) "get-symbol-id" (func 8) (func (type 26)))
+    (export (;23;) "get-all-symbols-num" (func 9) (func (type 20)))
+    (export (;24;) "get-all-strings-num" (func 10) (func (type 20)))
+    (type (;27;) (func (param "symbol-id" s32) (result 19)))
+    (export (;25;) "get-symbol-info" (func 11) (func (type 27)))
+    (type (;28;) (list s32))
+    (type (;29;) (func (param "symbol-id" s32) (result 28)))
+    (export (;26;) "get-symbol-values" (func 12) (func (type 29)))
+    (export (;27;) "get-symbols-memory-size" (func 13) (func (type 20)))
   )
   (instance $mmcomando:zengine-scripts/manage@0.1.0-shim-instance (;1;) (instantiate $mmcomando:zengine-scripts/manage@0.1.0-shim-component
       (with "import-func-test-func" (func $test-func))
@@ -871,6 +926,7 @@
       (with "import-func-get-name" (func $get-name))
       (with "import-func-call-function" (func $call-function))
       (with "import-func-call-function-discard" (func $call-function-discard))
+      (with "import-func-call-function-args2-discard" (func $call-function-args2-discard))
       (with "import-func-call-function-bool" (func $call-function-bool))
       (with "import-func-get-symbol-id" (func $get-symbol-id))
       (with "import-func-get-all-symbols-num" (func $get-all-symbols-num))
