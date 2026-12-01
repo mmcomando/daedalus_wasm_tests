@@ -790,6 +790,10 @@
       ;; [i32]
       i32.const 0
       ;; [i32 i32]
+      call 0
+      ;; [i32]
+      i32.const 0
+      ;; [i32 i32]
       local.set 0
       ;; [i32]
       local.set 1
@@ -829,6 +833,10 @@
       call 3
       ;; []
       i32.const 1
+      ;; [i32]
+      i32.const 0
+      ;; [i32 i32]
+      call 0
       ;; [i32]
       i32.const 0
       ;; [i32 i32]
@@ -874,6 +882,10 @@
       ;; [i32]
       i32.const 0
       ;; [i32 i32]
+      call 0
+      ;; [i32]
+      i32.const 0
+      ;; [i32 i32]
       local.set 0
       ;; [i32]
       local.set 1
@@ -903,6 +915,10 @@
       call 2
       ;; [i32]
       i32.const 1
+      ;; [i32 i32]
+      i32.const 0
+      ;; [i32 i32 i32]
+      call 0
       ;; [i32 i32]
       i32.const 0
       ;; [i32 i32 i32]

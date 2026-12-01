@@ -788,6 +788,10 @@
       (local i32 i32)
       i32.const 0
       ;; [i32]
+      i32.const 0
+      ;; [i32 i32]
+      call 0
+      ;; [i32]
       call 6
       ;; []
       i32.const 10
@@ -827,6 +831,10 @@
       call 3
       ;; []
       i32.const 1
+      ;; [i32]
+      i32.const 0
+      ;; [i32 i32]
+      call 0
       ;; [i32]
       call 6
       ;; []
@@ -868,6 +876,10 @@
       ;; []
       i32.const 0
       ;; [i32]
+      i32.const 0
+      ;; [i32 i32]
+      call 0
+      ;; [i32]
       call 6
       ;; []
       global.get 0
@@ -887,6 +899,10 @@
       call 2
       ;; [i32 i32]
       i32.const 1
+      ;; [i32 i32 i32]
+      i32.const 0
+      ;; [i32 i32 i32 i32]
+      call 0
       ;; [i32 i32 i32]
       call 6
       ;; [i32 i32]

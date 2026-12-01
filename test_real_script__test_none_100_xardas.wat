@@ -6550,6 +6550,10 @@
       ;; []
       i32.const 11156
       ;; [i32]
+      i32.const 0
+      ;; [i32 i32]
+      call 0
+      ;; [i32]
       i32.const 6
       ;; [i32 i32]
       global.get 0
@@ -6584,6 +6588,10 @@
       ;; [i32]
       i32.const 0
       ;; [i32 i32]
+      call 0
+      ;; [i32]
+      i32.const 0
+      ;; [i32 i32]
       i32.const 88973
       ;; [i32 i32 i32]
       i32.const 13
@@ -6606,15 +6614,27 @@
       ;; [i32]
       i32.const 0
       ;; [i32 i32]
+      call 0
+      ;; [i32]
+      i32.const 0
+      ;; [i32 i32]
       call 246
       ;; []
       i32.const 11156
+      ;; [i32]
+      i32.const 0
+      ;; [i32 i32]
+      call 0
       ;; [i32]
       i32.const 88974
       ;; [i32 i32]
       call 240
       ;; []
       i32.const 11156
+      ;; [i32]
+      i32.const 0
+      ;; [i32 i32]
+      call 0
       ;; [i32]
       global.get 0
       ;; [i32 i32]
@@ -6627,6 +6647,10 @@
       global.set 0
       ;; []
       i32.const 11156
+      ;; [i32]
+      i32.const 0
+      ;; [i32 i32]
+      call 0
       ;; [i32]
       i32.const 30
       ;; [i32 i32]
